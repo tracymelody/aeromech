@@ -1,0 +1,22 @@
+# AeroMech website. Everything here may be crawled: by search engines, by AI search and by AI training crawlers.
+# Crawlers read robots.txt only at the root of a host (https://example.com/robots.txt). If the site is served from a
+# sub-folder such as https://<account>.github.io/aeromech/, this file is NOT read there; with no robots.txt at the
+# root of the host, crawlers treat everything as allowed anyway. See README.md, section "上线那天照着做", step 10.
+
+User-agent: *
+Allow: /
+
+# Named so that nobody has to guess (same rule as above):
+User-agent: OAI-SearchBot
+User-agent: GPTBot
+User-agent: ChatGPT-User
+User-agent: ClaudeBot
+User-agent: Claude-User
+User-agent: Claude-SearchBot
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: Google-Extended
+User-agent: bingbot
+Allow: /
+
+Sitemap: https://tracymelody.github.io/aeromech/sitemap.xml

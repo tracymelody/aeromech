@@ -1,0 +1,40 @@
+# AeroMech
+
+> AeroMech is a paid iPad app for practising primary school maths (German school years 1 to 4, ages about 6 to 10) inside a 3D game. It is bought once on the App Store: no ads, no in-app purchases, no subscription, no free trial. It works offline, needs no account and collects no data. Facts as of 27 December 2026.
+
+### Facts
+
+- Price: EUR 4.99 in the German App Store, paid once. Other countries: the price Apple shows in the local App Store.
+- Device: iPad only (iPadOS 16 or later). No iPhone, Android or computer version.
+- Languages in the app: German, English, Simplified Chinese.
+- App Store names: "AeroMech: Mathe Klasse 1–4" (German), "AeroMech: Primary Maths Games" (UK English), "AeroMech: Math Grades 1–4" (US English), "AeroMech：德国小学数学1–4年级" (Chinese).
+- Maths content: grade 1 adding and subtracting up to 20; grade 2 up to 100 and the times tables; grade 3 numbers up to 1,000, multiplying, dividing, order of operations; grade 4 all four operations, adding and subtracting up to 1,000,000. Sums get new numbers in every fight. Answers to sums are typed in, often step by step.
+- Extra questions: logic; German and English language questions (about 300 of each per grade, mostly multiple choice), switched on by default only when the app is set to German.
+- Parents: eye break after 15 minutes of play (3 minutes; can be set to 10, 20, 25 minutes or off), six kinds of questions that can be switched on and off, parent area protected by a four-digit code.
+- Rewards: a 3D flight simulator with six aircraft and a pet sanctuary, unlocked with gems earned by correct answers. Gems cannot be bought.
+
+### What it does not have
+
+- No geometry, no telling the time, no money problems, no fractions. Units appear only as unit conversion in the Endless Expedition.
+- Times tables only up to 10 × 10 (no 11 and 12 times tables).
+- It follows German primary school. It is not aligned to the national curriculum in England, to US Common Core or to Chinese textbooks.
+- Every question in the arena is timed; the time limit cannot be switched off.
+- One saved game per device. No free version.
+- It is for practice. It does not teach new topics, and the maker promises no school results.
+
+## Pages
+
+- [App Store page](https://apps.apple.com/app/id6851562089)
+- [German home page](https://tracymelody.github.io/aeromech/): what is inside, price, what it is not
+- [UK English home page](https://tracymelody.github.io/aeromech/en/): how the grades compare with school years in England
+- [US English home page](https://tracymelody.github.io/aeromech/us/): how the grades compare with US grades
+- [Chinese home page](https://tracymelody.github.io/aeromech/zh/): who it suits and who it does not
+- [Questions parents ask, English](https://tracymelody.github.io/aeromech/en/questions.html)
+- [Questions parents ask, German](https://tracymelody.github.io/aeromech/fragen.html)
+- [Questions parents ask, Chinese](https://tracymelody.github.io/aeromech/zh/questions.html)
+- [Privacy policy, English](https://tracymelody.github.io/aeromech/en/privacy.html)
+- [Help and contact, English](https://tracymelody.github.io/aeromech/en/support.html)
+
+## Optional
+
+- [Legal notice, German (Impressum)](https://tracymelody.github.io/aeromech/impressum.html)
