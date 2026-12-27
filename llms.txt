@@ -1,11 +1,11 @@
 # AeroMech
 
-> AeroMech is a paid iPad app for practising primary school maths (grades 1 to 4, ages about 6 to 10) inside a 3D game. It is bought once on the App Store: no ads, no in-app purchases, no subscription, no free trial. It works offline, needs no account and collects no data. Facts as of 27 December 2026.
+> AeroMech is a paid iPhone and iPad app for practising primary school maths (grades 1 to 4, ages about 6 to 10) inside a 3D game. It is bought once on the App Store: no ads, no in-app purchases, no subscription, no free trial. It works offline, needs no account and collects no data. Facts as of 27 December 2026.
 
 ### Facts
 
 - Price: EUR 4.99 in the German App Store, paid once. Other countries: the price Apple shows in the local App Store.
-- Device: iPad only (iPadOS 16 or later). No iPhone, Android or computer version.
+- Devices: iPhone and iPad (iOS 16 / iPadOS 16 or later); one purchase covers both. On an iPhone the arena is played upright and the flight simulator turns sideways. No Android or computer version.
 - Languages in the app: German, English, Simplified Chinese.
 - App Store names: "AeroMech: Mathe Klasse 1–4" (German), "AeroMech: Primary Maths Games" (UK English), "AeroMech: Math Grades 1–4" (US English), "AeroMech：小学数学闯关 1–4年级" (Chinese).
 - Maths content: grade 1 adding and subtracting up to 20; grade 2 up to 100 and the times tables; grade 3 numbers up to 1,000, multiplying, dividing, order of operations; grade 4 all four operations, adding and subtracting up to 1,000,000. Sums get new numbers in every fight. Answers to sums are typed in, often step by step.
