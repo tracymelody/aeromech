@@ -8,7 +8,7 @@
 - Devices: iPhone and iPad (iOS 16 / iPadOS 16 or later); one purchase covers both. On an iPhone the arena is played upright and the flight simulator turns sideways. No Android or computer version.
 - Languages in the app: German, English, Simplified Chinese.
 - App Store names: "AeroMech: Mathe Klasse 1–4" (German), "AeroMech: Primary Maths Games" (UK English), "AeroMech: Math Grades 1–4" (US English), "AeroMech：小学数学闯关 1–4年级" (Chinese).
-- Maths content: grade 1 adding and subtracting up to 20; grade 2 up to 100 and the times tables; grade 3 numbers up to 1,000, multiplying, dividing, order of operations; grade 4 all four operations, adding and subtracting up to 1,000,000. Sums get new numbers in every fight. Answers to sums are typed in, often step by step.
+- Maths content: grade 1 adding and subtracting up to 20; grade 2 up to 100 and the times tables; grade 3 numbers up to 1,000, multiplying, dividing, order of operations; grade 4 all four operations, adding and subtracting up to 1,000,000, multiplying up to two-digit by two-digit and dividing up to four-digit by one-digit (depending on the difficulty level). Sums get new numbers in every fight. Answers to sums are typed in, often step by step.
 - Extra questions: logic; German and English language questions (about 300 of each per grade, mostly multiple choice), switched on by default only when the app is set to German.
 - Parents: eye break after 15 minutes of play (3 minutes; can be set to 10, 20, 25 minutes or off), six kinds of questions that can be switched on and off, parent area protected by a four-digit code.
 - Rewards: a 3D flight simulator with six aircraft and a pet sanctuary, unlocked with gems earned by correct answers. Gems cannot be bought.
